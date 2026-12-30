@@ -1,0 +1,2221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kicks — Sneakers, Formals, Sandals &amp; Boots in Lusaka | Order on WhatsApp</title>
+<meta name="description" content="Kicks is a shoe store in Lusaka. Browse sneakers, formal shoes, sandals and boots for men, women and kids. Pick your size and colour, then order on WhatsApp.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ==========================================================================
+   KICKS SHOE STORE — STYLESHEET
+   Palette: Off-white + ink black + vivid orange accent
+   ========================================================================== */
+
+:root{
+  /* ---------- SWAP THE HERO IMAGES HERE ---------- */
+  --hero-main: url("https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80");
+  --hero-small: url("https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=600&q=80");
+  /* ---------------------------------------------- */
+
+  --ink:#0B0B0C;
+  --ink-soft:#2A2A2E;
+  --paper:#FAFAF7;
+  --card:#FFFFFF;
+  --muted:#6B6B70;
+  --line:#E6E6E1;
+  --line-strong:#D4D4CC;
+
+  --accent:#FF4D00;
+  --accent-dark:#D93E00;
+  --accent-soft:#FFF0E9;
+
+  --wa:#25D366;
+  --wa-dark:#128C7E;
+
+  --radius:16px;
+  --shadow-lg:0 26px 64px rgba(11,11,12,.18);
+  --shadow-md:0 14px 36px rgba(11,11,12,.10);
+  --shadow-sm:0 6px 18px rgba(11,11,12,.07);
+  --ease:cubic-bezier(.22,.8,.28,1);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{
+  font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.65;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+ul,ol{list-style:none}
+a{color:inherit}
+button{font-family:inherit}
+
+h1,h2,h3,h4,.display{
+  font-family:'Archivo','Inter',sans-serif;
+  letter-spacing:-.03em;
+  line-height:1.08;
+}
+
+/* ==========================================================================
+   UTILITIES
+   ========================================================================== */
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+.section{padding:84px 0}
+
+.eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.24em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:14px;
+}
+.eyebrow::before{
+  content:"";
+  width:26px;height:2px;
+  background:var(--accent);
+}
+
+.section-head{max-width:740px;margin-bottom:40px}
+.section-head h2{
+  font-size:clamp(1.9rem,4vw,2.7rem);
+  font-weight:800;
+  color:var(--ink);
+  margin-bottom:14px;
+}
+.section-head p{color:var(--muted);font-size:1.02rem}
+
+/* ==========================================================================
+   BUTTONS
+   ========================================================================== */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  padding:14px 26px;
+  border-radius:10px;
+  font-size:14.5px;
+  font-weight:600;
+  text-decoration:none;
+  cursor:pointer;
+  border:1px solid transparent;
+  transition:transform .22s var(--ease), box-shadow .22s var(--ease), background .22s var(--ease), color .22s var(--ease), border-color .22s var(--ease);
+  line-height:1.2;
+  font-family:'Archivo',sans-serif;
+  letter-spacing:-.01em;
+}
+.btn svg{flex-shrink:0}
+
+.btn-ink{
+  background:var(--ink);
+  color:#fff;
+  border-color:var(--ink);
+  box-shadow:0 10px 26px rgba(11,11,12,.22);
+}
+.btn-ink:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(11,11,12,.32);background:#1c1c20}
+
+.btn-accent{
+  background:linear-gradient(135deg,var(--accent),var(--accent-dark));
+  color:#fff;
+  border-color:rgba(255,255,255,.2);
+  box-shadow:0 10px 26px rgba(255,77,0,.3);
+  font-weight:700;
+}
+.btn-accent:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(255,77,0,.42)}
+
+.btn-wa{
+  background:linear-gradient(135deg,var(--wa),var(--wa-dark));
+  color:#fff;
+  border-color:rgba(255,255,255,.25);
+  box-shadow:0 8px 22px rgba(37,211,102,.28);
+}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(37,211,102,.4)}
+
+.btn-outline{
+  background:#fff;
+  color:var(--ink);
+  border-color:var(--line-strong);
+}
+.btn-outline:hover{border-color:var(--ink);transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+
+.btn-sm{padding:10px 14px;font-size:13px;border-radius:9px}
+.btn-block{width:100%}
+
+/* ==========================================================================
+   HEADER
+   ========================================================================== */
+.site-header{
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(250,250,247,.92);
+  -webkit-backdrop-filter:blur(14px);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  max-width:1200px;
+  margin:0 auto;
+  padding:0 24px;
+  height:74px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:18px;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  text-decoration:none;
+  color:var(--ink);
+  flex-shrink:0;
+}
+.brand-mark{
+  width:42px;height:42px;
+  border-radius:11px;
+  background:var(--ink);
+  display:grid;place-items:center;
+  font-family:'Archivo',sans-serif;
+  font-weight:900;
+  font-size:17px;
+  color:#fff;
+  letter-spacing:-.05em;
+  position:relative;
+  overflow:hidden;
+}
+.brand-mark::after{
+  content:"";
+  position:absolute;
+  bottom:0;left:0;right:0;
+  height:4px;
+  background:var(--accent);
+}
+.brand-text strong{
+  display:block;
+  font-family:'Archivo',sans-serif;
+  font-size:17px;
+  font-weight:900;
+  letter-spacing:.04em;
+  line-height:1.05;
+}
+.brand-text span{
+  display:block;
+  font-size:9.5px;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-top:1px;
+}
+
+.nav-links{display:flex;align-items:center;gap:2px}
+.nav-links a{
+  display:block;
+  color:var(--ink-soft);
+  text-decoration:none;
+  font-size:13.5px;
+  font-weight:600;
+  padding:9px 13px;
+  border-radius:8px;
+  transition:color .2s, background .2s;
+  white-space:nowrap;
+}
+.nav-links a:hover{color:var(--ink);background:#EFEFEA}
+
+.nav-cta > a{
+  background:linear-gradient(135deg,var(--wa),var(--wa-dark));
+  color:#fff !important;
+  font-weight:700;
+  padding:10px 18px !important;
+  border-radius:9px !important;
+  margin-left:8px;
+  box-shadow:0 6px 16px rgba(37,211,102,.28);
+}
+.nav-cta > a:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(37,211,102,.38)}
+
+.nav-toggle{
+  display:none;
+  width:44px;height:44px;
+  border-radius:10px;
+  background:transparent;
+  border:1px solid var(--line-strong);
+  color:var(--ink);
+  font-size:19px;
+  cursor:pointer;
+  place-items:center;
+  transition:background .2s;
+}
+.nav-toggle:hover{background:#EFEFEA}
+
+/* ==========================================================================
+   HERO
+   ========================================================================== */
+.hero{
+  padding:64px 0 72px;
+  position:relative;
+  overflow:hidden;
+}
+.hero::before{
+  content:"";
+  position:absolute;
+  top:-180px;right:-140px;
+  width:560px;height:560px;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(255,77,0,.09),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  gap:56px;
+  align-items:center;
+  position:relative;
+}
+.hero-copy h1{
+  font-size:clamp(2.5rem,6.2vw,4.4rem);
+  font-weight:900;
+  line-height:1.02;
+  letter-spacing:-.04em;
+  margin-bottom:20px;
+}
+.hero-copy h1 em{
+  font-style:normal;
+  color:var(--accent);
+  position:relative;
+  white-space:nowrap;
+}
+.hero-copy > p{
+  color:var(--muted);
+  font-size:clamp(1rem,1.8vw,1.12rem);
+  max-width:480px;
+  margin-bottom:30px;
+}
+.hero-actions{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-bottom:38px;
+}
+
+.hero-stats{
+  display:flex;
+  gap:34px;
+  flex-wrap:wrap;
+  padding-top:26px;
+  border-top:1px solid var(--line);
+}
+.hero-stats li strong{
+  display:block;
+  font-family:'Archivo',sans-serif;
+  font-size:1.5rem;
+  font-weight:900;
+  color:var(--ink);
+  line-height:1;
+  letter-spacing:-.03em;
+}
+.hero-stats li span{
+  display:block;
+  font-size:11.5px;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--muted);
+  font-weight:600;
+  margin-top:6px;
+}
+
+/* Hero visual collage */
+.hero-visual{position:relative;padding-bottom:26px}
+.hv-main{
+  width:100%;
+  aspect-ratio:4/5;
+  object-fit:cover;
+  border-radius:22px;
+  box-shadow:var(--shadow-lg);
+}
+.hv-small{
+  position:absolute;
+  bottom:0;
+  left:-18px;
+  width:44%;
+  aspect-ratio:1;
+  object-fit:cover;
+  border-radius:18px;
+  border:7px solid var(--paper);
+  box-shadow:var(--shadow-md);
+}
+.hv-chip{
+  position:absolute;
+  top:22px;
+  right:-12px;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:10px 18px;
+  font-size:12.5px;
+  font-weight:700;
+  font-family:'Archivo',sans-serif;
+  letter-spacing:.01em;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  box-shadow:var(--shadow-md);
+  white-space:nowrap;
+}
+.hv-chip::before{
+  content:"";
+  width:8px;height:8px;
+  border-radius:50%;
+  background:var(--wa);
+  box-shadow:0 0 0 3px rgba(37,211,102,.22);
+}
+
+/* ==========================================================================
+   TICKER
+   ========================================================================== */
+.ticker{
+  background:var(--ink);
+  color:#fff;
+  overflow:hidden;
+  padding:15px 0;
+  border-top:1px solid #1c1c20;
+  border-bottom:1px solid #1c1c20;
+}
+.ticker-track{
+  display:flex;
+  width:max-content;
+  animation:ticker 30s linear infinite;
+}
+.ticker-track ul{
+  display:flex;
+  gap:52px;
+  padding-right:52px;
+  white-space:nowrap;
+}
+.ticker-track li{
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  color:rgba(255,255,255,.82);
+}
+.ticker-track li::before{
+  content:"◆";
+  color:var(--accent);
+  font-size:8px;
+}
+@keyframes ticker{to{transform:translateX(-50%)}}
+
+/* ==========================================================================
+   SHOP — FILTERS
+   ========================================================================== */
+.shop-head{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:20px;
+  flex-wrap:wrap;
+  margin-bottom:26px;
+}
+.shop-count{
+  font-family:'Archivo',sans-serif;
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  color:var(--muted);
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:9px 18px;
+  white-space:nowrap;
+}
+.shop-count strong{color:var(--ink)}
+
+.filters{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:24px;
+  display:grid;
+  gap:24px;
+  margin-bottom:36px;
+  box-shadow:var(--shadow-sm);
+}
+.filter-group{display:grid;gap:11px}
+.filter-label{
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--muted);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+.filter-label .price-readout{
+  font-family:'Archivo',sans-serif;
+  font-size:12.5px;
+  letter-spacing:.01em;
+  text-transform:none;
+  color:var(--ink);
+  font-weight:700;
+}
+
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{
+  padding:9px 17px;
+  border-radius:999px;
+  border:1px solid var(--line-strong);
+  background:#fff;
+  font-size:13px;
+  font-weight:600;
+  color:var(--ink-soft);
+  cursor:pointer;
+  transition:all .2s var(--ease);
+  font-family:'Inter',sans-serif;
+  line-height:1.2;
+}
+.pill:hover{border-color:var(--ink);color:var(--ink)}
+.pill.active{
+  background:var(--ink);
+  color:#fff;
+  border-color:var(--ink);
+  box-shadow:0 6px 16px rgba(11,11,12,.2);
+}
+
+/* Dual-thumb price slider */
+.price-slider{
+  position:relative;
+  height:34px;
+  margin-top:4px;
+}
+.price-track{
+  position:absolute;
+  top:50%;
+  left:0;right:0;
+  height:5px;
+  background:#EDEDE7;
+  border-radius:999px;
+  transform:translateY(-50%);
+  overflow:hidden;
+}
+.price-fill{
+  position:absolute;
+  top:0;
+  height:100%;
+  background:linear-gradient(90deg,var(--accent),var(--accent-dark));
+  border-radius:999px;
+  transition:left .08s linear, width .08s linear;
+}
+.price-slider input[type="range"]{
+  position:absolute;
+  top:0;left:0;
+  width:100%;
+  height:34px;
+  margin:0;
+  background:none;
+  -webkit-appearance:none;
+  appearance:none;
+  pointer-events:none;
+  z-index:4;
+}
+.price-slider input[type="range"]::-webkit-slider-thumb{
+  -webkit-appearance:none;
+  appearance:none;
+  pointer-events:auto;
+  width:20px;height:20px;
+  border-radius:50%;
+  background:#fff;
+  border:2.5px solid var(--accent);
+  cursor:grab;
+  box-shadow:0 2px 8px rgba(11,11,12,.22);
+  transition:transform .15s;
+}
+.price-slider input[type="range"]::-webkit-slider-thumb:active{
+  cursor:grabbing;
+  transform:scale(1.15);
+}
+.price-slider input[type="range"]::-moz-range-thumb{
+  pointer-events:auto;
+  width:20px;height:20px;
+  border-radius:50%;
+  background:#fff;
+  border:2.5px solid var(--accent);
+  cursor:grab;
+  box-shadow:0 2px 8px rgba(11,11,12,.22);
+}
+.price-slider input[type="range"]::-moz-range-track{background:none;border:none}
+
+.sort-select{
+  width:100%;
+  font-family:'Inter',sans-serif;
+  font-size:13.5px;
+  font-weight:600;
+  color:var(--ink);
+  background:#fff;
+  border:1px solid var(--line-strong);
+  border-radius:10px;
+  padding:11px 14px;
+  cursor:pointer;
+  outline:none;
+  transition:border-color .2s, box-shadow .2s;
+  appearance:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%230B0B0C' stroke-width='1.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;
+  background-position:right 14px center;
+  padding-right:38px;
+}
+.sort-select:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(255,77,0,.14)}
+
+/* ==========================================================================
+   PRODUCT GRID
+   ========================================================================== */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(248px,1fr));
+  gap:22px;
+}
+
+.product{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:16px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  cursor:pointer;
+  transition:transform .3s var(--ease), box-shadow .3s var(--ease), border-color .3s var(--ease);
+  position:relative;
+}
+.product:hover{
+  transform:translateY(-6px);
+  box-shadow:var(--shadow-md);
+  border-color:var(--line-strong);
+}
+
+.product-media{
+  position:relative;
+  aspect-ratio:1/1;
+  background:#F2F2ED;
+  overflow:hidden;
+}
+.product-media img{
+  width:100%;height:100%;
+  object-fit:cover;
+  transition:transform .55s var(--ease);
+}
+.product:hover .product-media img{transform:scale(1.07)}
+
+.product-tag{
+  position:absolute;
+  top:12px;left:12px;
+  background:var(--ink);
+  color:#fff;
+  font-family:'Archivo',sans-serif;
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  padding:6px 11px;
+  border-radius:6px;
+  z-index:2;
+}
+.product-tag.hot{background:var(--accent)}
+
+.product-cat{
+  position:absolute;
+  top:12px;right:12px;
+  background:rgba(255,255,255,.92);
+  -webkit-backdrop-filter:blur(6px);
+  backdrop-filter:blur(6px);
+  color:var(--ink);
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  padding:6px 10px;
+  border-radius:6px;
+  z-index:2;
+}
+
+.product-body{
+  padding:16px 16px 18px;
+  display:flex;
+  flex-direction:column;
+  flex:1;
+}
+.product-meta{
+  font-size:10.5px;
+  font-weight:700;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-bottom:6px;
+}
+.product-name{
+  font-family:'Archivo',sans-serif;
+  font-size:1.06rem;
+  font-weight:800;
+  color:var(--ink);
+  line-height:1.2;
+  margin-bottom:4px;
+  letter-spacing:-.02em;
+}
+.product-sub{
+  font-size:12.5px;
+  color:var(--muted);
+  margin-bottom:12px;
+}
+.product-price{
+  font-family:'Archivo',sans-serif;
+  font-size:1.22rem;
+  font-weight:900;
+  color:var(--ink);
+  letter-spacing:-.03em;
+  margin-bottom:14px;
+}
+.product-price span{
+  font-size:11px;
+  font-weight:600;
+  color:var(--muted);
+  letter-spacing:.04em;
+  text-transform:uppercase;
+  margin-left:4px;
+}
+.product-actions{
+  display:flex;
+  gap:8px;
+  margin-top:auto;
+}
+.product-actions .btn{flex:1;padding:10px 10px;font-size:12.5px;border-radius:9px}
+
+/* Empty state */
+.empty{
+  text-align:center;
+  padding:70px 24px;
+  background:#fff;
+  border:1px dashed var(--line-strong);
+  border-radius:18px;
+}
+.empty-icon{
+  width:56px;height:56px;
+  border-radius:14px;
+  background:#F2F2ED;
+  color:var(--muted);
+  display:grid;place-items:center;
+  margin:0 auto 18px;
+  font-size:22px;
+}
+.empty h3{
+  font-family:'Archivo',sans-serif;
+  font-size:1.25rem;
+  font-weight:800;
+  margin-bottom:8px;
+  color:var(--ink);
+}
+.empty p{color:var(--muted);font-size:.94rem;margin-bottom:20px}
+
+/* ==========================================================================
+   HOW TO ORDER
+   ========================================================================== */
+.how{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.how-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:20px;
+}
+.how-item{
+  padding:30px 26px;
+  border:1px solid var(--line);
+  border-radius:16px;
+  background:var(--paper);
+  position:relative;
+  transition:transform .3s var(--ease), box-shadow .3s var(--ease);
+}
+.how-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm)}
+.how-num{
+  font-family:'Archivo',sans-serif;
+  font-size:2.4rem;
+  font-weight:900;
+  line-height:1;
+  color:var(--accent);
+  letter-spacing:-.05em;
+  margin-bottom:14px;
+}
+.how-item h3{
+  font-size:1.08rem;
+  font-weight:800;
+  color:var(--ink);
+  margin-bottom:8px;
+}
+.how-item p{font-size:.92rem;color:var(--muted)}
+
+/* ==========================================================================
+   CTA BAND
+   ========================================================================== */
+.cta-band{
+  background:var(--ink);
+  color:#fff;
+  padding:76px 24px;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+}
+.cta-band::before{
+  content:"";
+  position:absolute;
+  top:-140px;right:-120px;
+  width:420px;height:420px;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(255,77,0,.22),transparent 70%);
+}
+.cta-band::after{
+  content:"";
+  position:absolute;
+  bottom:-180px;left:-120px;
+  width:380px;height:380px;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(255,77,0,.14),transparent 70%);
+}
+.cta-inner{position:relative;z-index:2;max-width:680px;margin:0 auto}
+.cta-band h2{
+  font-size:clamp(1.9rem,4.2vw,2.8rem);
+  font-weight:900;
+  margin-bottom:14px;
+  letter-spacing:-.04em;
+}
+.cta-band p{
+  color:rgba(255,255,255,.78);
+  font-size:1.03rem;
+  margin-bottom:30px;
+}
+.cta-actions{
+  display:flex;
+  gap:12px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+.site-footer{
+  background:var(--paper);
+  border-top:1px solid var(--line);
+  padding:56px 24px 28px;
+  color:var(--muted);
+}
+.footer-inner{
+  max-width:1200px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:1.6fr 1fr 1fr 1.1fr;
+  gap:36px;
+  padding-bottom:34px;
+  border-bottom:1px solid var(--line);
+}
+.footer-brand p{
+  font-size:.9rem;
+  margin-top:14px;
+  max-width:300px;
+  color:var(--muted);
+}
+.footer-col h4{
+  font-size:10.5px;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--ink);
+  margin-bottom:15px;
+  font-weight:700;
+  font-family:'Archivo',sans-serif;
+}
+.footer-col a,
+.footer-col button{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  color:var(--muted);
+  text-decoration:none;
+  font-size:.88rem;
+  padding:5px 0;
+  background:none;
+  border:none;
+  cursor:pointer;
+  transition:color .2s, padding-left .2s;
+  text-align:left;
+  width:100%;
+}
+.footer-col a:hover,
+.footer-col button:hover{color:var(--ink);padding-left:5px}
+.footer-col a svg,
+.footer-col button svg{width:14px;height:14px;flex-shrink:0}
+.footer-bottom{
+  max-width:1200px;
+  margin:0 auto;
+  padding-top:22px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:14px;
+  flex-wrap:wrap;
+  font-size:.8rem;
+  color:var(--muted);
+}
+.footer-bottom a{color:var(--muted);text-decoration:none}
+.footer-bottom a:hover{color:var(--ink)}
+
+/* ==========================================================================
+   PRODUCT MODAL
+   ========================================================================== */
+.modal-overlay{
+  position:fixed;
+  inset:0;
+  z-index:200;
+  background:rgba(11,11,12,.72);
+  -webkit-backdrop-filter:blur(6px);
+  backdrop-filter:blur(6px);
+  display:grid;
+  place-items:center;
+  padding:20px;
+  opacity:0;
+  visibility:hidden;
+  transition:opacity .3s var(--ease), visibility .3s var(--ease);
+}
+.modal-overlay.open{opacity:1;visibility:visible}
+
+.modal{
+  background:#fff;
+  border-radius:22px;
+  max-width:900px;
+  width:100%;
+  max-height:92vh;
+  overflow:auto;
+  position:relative;
+  transform:translateY(24px) scale(.97);
+  transition:transform .38s var(--ease);
+  box-shadow:var(--shadow-lg);
+}
+.modal-overlay.open .modal{transform:none}
+
+.modal-close{
+  position:absolute;
+  top:16px;right:16px;
+  z-index:5;
+  width:42px;height:42px;
+  border-radius:50%;
+  background:#fff;
+  border:1px solid var(--line);
+  color:var(--ink);
+  font-size:17px;
+  cursor:pointer;
+  display:grid;place-items:center;
+  transition:background .2s, transform .2s, border-color .2s;
+  box-shadow:var(--shadow-sm);
+}
+.modal-close:hover{background:var(--ink);color:#fff;border-color:var(--ink);transform:rotate(90deg)}
+
+.modal-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+}
+.modal-media{
+  background:#F2F2ED;
+  position:relative;
+  min-height:100%;
+}
+.modal-media img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  min-height:420px;
+  max-height:560px;
+}
+.modal-body{
+  padding:36px 34px 32px;
+  display:flex;
+  flex-direction:column;
+}
+
+.modal-tag{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  font-size:10.5px;
+  font-weight:700;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:12px;
+}
+.modal-tag::before{
+  content:"";
+  width:18px;height:2px;
+  background:var(--accent);
+}
+
+.modal-body h3{
+  font-family:'Archivo',sans-serif;
+  font-size:clamp(1.5rem,3vw,1.9rem);
+  font-weight:900;
+  color:var(--ink);
+  letter-spacing:-.03em;
+  line-height:1.1;
+  margin-bottom:10px;
+}
+.modal-price{
+  font-family:'Archivo',sans-serif;
+  font-size:1.7rem;
+  font-weight:900;
+  color:var(--ink);
+  letter-spacing:-.04em;
+  margin-bottom:16px;
+}
+.modal-price span{
+  font-size:12px;
+  font-weight:600;
+  color:var(--muted);
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  margin-left:5px;
+}
+.modal-desc{
+  font-size:.95rem;
+  color:var(--muted);
+  line-height:1.68;
+  margin-bottom:24px;
+}
+
+.opt-group{margin-bottom:20px}
+.opt-label{
+  display:block;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-bottom:10px;
+}
+.opt-row{display:flex;flex-wrap:wrap;gap:8px}
+
+.size-opt{
+  min-width:48px;
+  height:44px;
+  padding:0 12px;
+  border-radius:10px;
+  border:1.5px solid var(--line-strong);
+  background:#fff;
+  font-family:'Archivo',sans-serif;
+  font-weight:700;
+  font-size:14px;
+  color:var(--ink);
+  cursor:pointer;
+  transition:all .2s var(--ease);
+  display:grid;
+  place-items:center;
+}
+.size-opt:hover{border-color:var(--ink)}
+.size-opt.active{
+  background:var(--ink);
+  color:#fff;
+  border-color:var(--ink);
+  box-shadow:0 6px 14px rgba(11,11,12,.22);
+}
+
+.color-opt{
+  width:40px;height:40px;
+  border-radius:50%;
+  border:2px solid var(--line);
+  background:#fff;
+  padding:3px;
+  cursor:pointer;
+  transition:border-color .2s, transform .2s;
+}
+.color-opt:hover{transform:scale(1.08)}
+.color-opt span{
+  display:block;
+  width:100%;height:100%;
+  border-radius:50%;
+  border:1px solid rgba(0,0,0,.1);
+}
+.color-opt.active{border-color:var(--ink);box-shadow:0 0 0 2px #fff inset}
+
+.modal-selection{
+  font-size:.85rem;
+  color:var(--muted);
+  margin-bottom:16px;
+  padding:11px 14px;
+  background:var(--paper);
+  border-radius:9px;
+  border:1px solid var(--line);
+}
+.modal-selection strong{color:var(--ink)}
+
+.modal-body .btn{margin-top:auto}
+
+/* ==========================================================================
+   FLOATING WHATSAPP
+   ========================================================================== */
+.wa-float{
+  position:fixed;
+  bottom:24px;
+  right:24px;
+  z-index:99;
+  width:56px;height:56px;
+  border-radius:50%;
+  background:linear-gradient(135deg,var(--wa),var(--wa-dark));
+  display:grid;
+  place-items:center;
+  box-shadow:0 12px 30px rgba(37,211,102,.45);
+  transition:transform .25s var(--ease), box-shadow .25s var(--ease);
+  animation:waPulse 2.4s infinite;
+}
+.wa-float:hover{transform:scale(1.08) translateY(-3px);box-shadow:0 16px 38px rgba(37,211,102,.6)}
+.wa-float svg{width:28px;height:28px;fill:#fff}
+.wa-float::after{
+  content:"Need help picking a size?";
+  position:absolute;
+  right:68px;
+  top:50%;
+  transform:translateY(-50%) translateX(8px);
+  background:var(--ink);
+  color:#fff;
+  font-size:12.5px;
+  font-weight:500;
+  padding:8px 14px;
+  border-radius:8px;
+  white-space:nowrap;
+  opacity:0;
+  pointer-events:none;
+  transition:opacity .25s var(--ease), transform .25s var(--ease);
+}
+.wa-float:hover::after{opacity:1;transform:translateY(-50%) translateX(0)}
+@keyframes waPulse{
+  0%,100%{box-shadow:0 12px 30px rgba(37,211,102,.45), 0 0 0 0 rgba(37,211,102,.5)}
+  50%{box-shadow:0 12px 30px rgba(37,211,102,.45), 0 0 0 14px rgba(37,211,102,0)}
+}
+
+/* ==========================================================================
+   SCROLL REVEAL
+   ========================================================================== */
+.reveal{
+  opacity:0;
+  transform:translateY(20px);
+  transition:opacity .7s var(--ease), transform .7s var(--ease);
+}
+.reveal.in{opacity:1;transform:none}
+
+/* ==========================================================================
+   RESPONSIVE
+   ========================================================================== */
+@media (min-width:900px){
+  .filters{
+    grid-template-columns:1.05fr 1.05fr 1.1fr .8fr;
+    align-items:end;
+  }
+}
+
+@media (max-width:980px){
+  .hero-inner{grid-template-columns:1fr;gap:44px}
+  .hero-visual{max-width:520px;margin:0 auto}
+  .footer-inner{grid-template-columns:1fr 1fr}
+  .footer-brand{grid-column:1 / -1}
+  .modal-grid{grid-template-columns:1fr}
+  .modal-media img{min-height:280px;max-height:320px}
+}
+
+@media (max-width:880px){
+  .nav-toggle{display:grid}
+  .nav-links{
+    position:fixed;
+    top:74px;
+    left:0;right:0;
+    flex-direction:column;
+    align-items:stretch;
+    gap:3px;
+    background:rgba(250,250,247,.99);
+    -webkit-backdrop-filter:blur(16px);
+    backdrop-filter:blur(16px);
+    padding:14px 22px 22px;
+    border-bottom:1px solid var(--line);
+    box-shadow:0 24px 40px rgba(11,11,12,.12);
+    display:none;
+    max-height:calc(100vh - 74px);
+    overflow-y:auto;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:13px 15px;font-size:15px}
+  .nav-cta > a{margin:8px 0 0;text-align:center;justify-content:center}
+}
+
+@media (max-width:640px){
+  .section{padding:60px 0}
+  .hero{padding:44px 0 56px}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .hero-actions .btn{width:100%}
+  .hero-stats{gap:24px}
+  .hero-stats li strong{font-size:1.25rem}
+  .hv-small{width:42%;left:-10px;bottom:0}
+  .hv-chip{top:14px;right:-6px;font-size:11px;padding:8px 14px}
+  .filters{padding:20px 18px;gap:20px}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+  .product-body{padding:13px 13px 15px}
+  .product-name{font-size:.96rem}
+  .product-price{font-size:1.05rem;margin-bottom:11px}
+  .product-actions{flex-direction:column}
+  .product-actions .btn{width:100%}
+  .footer-inner{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .modal-body{padding:26px 20px 22px}
+  .modal-close{top:12px;right:12px;width:38px;height:38px}
+  .wa-float{width:52px;height:52px;bottom:18px;right:18px}
+  .wa-float svg{width:26px;height:26px}
+  .wa-float::after{display:none}
+  .cta-actions{flex-direction:column}
+  .cta-actions .btn{width:100%}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    animation-duration:.01ms !important;
+    transition-duration:.01ms !important;
+    scroll-behavior:auto !important;
+  }
+  .reveal{opacity:1;transform:none}
+  .wa-float{animation:none}
+  .ticker-track{animation:none}
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <nav class="nav" aria-label="Main navigation">
+    <a href="#top" class="brand">
+      <span class="brand-mark">K</span>
+      <span class="brand-text">
+        <strong>KICKS</strong>
+        <span>Shoe Store · Lusaka</span>
+      </span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#shop">Shop</a></li>
+      <li><a href="#how">How to Order</a></li>
+      <li><a href="#shop" data-filter-link="men">Men</a></li>
+      <li><a href="#shop" data-filter-link="women">Women</a></li>
+      <li><a href="#shop" data-filter-link="kids">Kids</a></li>
+      <li class="nav-cta">
+        <a href="https://wa.me/260977123456" data-wa data-wa-text="Hello Kicks, I'd like to ask about a pair of shoes.">WhatsApp Us</a>
+      </li>
+    </ul>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="container hero-inner">
+
+      <div class="hero-copy">
+        <span class="eyebrow">Lusaka · Zambia</span>
+        <h1>Step into<br>something <em>different.</em></h1>
+        <p>
+          Sneakers, formals, sandals and boots for the whole family. Browse the collection,
+          pick your size and colour, and order straight on WhatsApp.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#shop" class="btn btn-ink">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>
+            </svg>
+            Shop all styles
+          </a>
+          <a href="https://wa.me/260977123456"
+             class="btn btn-wa"
+             data-wa
+             data-wa-text="Hello Kicks, I'd like help choosing a pair of shoes.">
+            <svg viewBox="0 0 32 32" width="17" height="17" fill="currentColor" aria-hidden="true">
+              <path d="M16.004 0h-.008C7.174 0 0 7.176 0 16c0 3.5.946 6.77 2.6 9.6L.08 32l6.6-2.47A15.9 15.9 0 0016.004 32C24.83 32 32 24.824 32 16S24.83 0 16.004 0zm0 29.2c-2.87 0-5.54-.78-7.84-2.14l-.56-.34-3.92 1.46 1.48-3.82-.36-.58A13.14 13.14 0 012.8 16c0-7.28 5.92-13.2 13.2-13.2S29.2 8.72 29.2 16s-5.92 13.2-13.196 13.2z"/>
+              <path d="M23.32 18.9c-.4-.2-2.36-1.16-2.72-1.3-.36-.13-.63-.2-.9.2-.26.4-1.02 1.3-1.25 1.56-.23.27-.46.3-.86.1-.4-.2-1.68-.62-3.2-1.98-1.18-1.05-1.98-2.35-2.2-2.75-.23-.4-.02-.62.17-.82.18-.18.4-.46.6-.7.2-.23.26-.4.4-.66.13-.27.06-.5-.03-.7-.1-.2-.9-2.16-1.23-2.96-.32-.78-.65-.67-.9-.68h-.76c-.27 0-.7.1-1.06.5-.36.4-1.4 1.36-1.4 3.32s1.43 3.86 1.63 4.12c.2.27 2.82 4.3 6.83 6.03.95.41 1.7.66 2.28.84.96.3 1.83.26 2.52.16.77-.11 2.36-.96 2.7-1.9.33-.93.33-1.73.23-1.9-.1-.16-.36-.26-.76-.46z"/>
+            </svg>
+            Ask about a size
+          </a>
+        </div>
+
+        <ul class="hero-stats">
+          <li>
+            <strong id="statCount">14</strong>
+            <span>Styles in stock</span>
+          </li>
+          <li>
+            <strong>K320</strong>
+            <span>Starting price</span>
+          </li>
+          <li>
+            <strong>24h</strong>
+            <span>Lusaka delivery</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero-visual">
+        <img class="hv-main" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80" alt="Red sneaker on a plain background" width="900" height="1125">
+        <img class="hv-small" src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=600&q=80" alt="White sneaker detail" width="600" height="600">
+        <span class="hv-chip">Free delivery in Lusaka</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== TICKER ===================== -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <ul>
+        <li>Free delivery in Lusaka</li>
+        <li>Pay on delivery</li>
+        <li>Order on WhatsApp</li>
+        <li>Sizes 3 – 12</li>
+        <li>New styles weekly</li>
+        <li>Free delivery in Lusaka</li>
+        <li>Pay on delivery</li>
+        <li>Order on WhatsApp</li>
+        <li>Sizes 3 – 12</li>
+        <li>New styles weekly</li>
+      </ul>
+      <ul>
+        <li>Free delivery in Lusaka</li>
+        <li>Pay on delivery</li>
+        <li>Order on WhatsApp</li>
+        <li>Sizes 3 – 12</li>
+        <li>New styles weekly</li>
+        <li>Free delivery in Lusaka</li>
+        <li>Pay on delivery</li>
+        <li>Order on WhatsApp</li>
+        <li>Sizes 3 – 12</li>
+        <li>New styles weekly</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===================== SHOP ===================== -->
+  <section class="section" id="shop">
+    <div class="container">
+
+      <div class="shop-head reveal">
+        <div class="section-head" style="margin-bottom:0">
+          <span class="eyebrow">The Collection</span>
+          <h2>Find your pair.</h2>
+          <p>Filter by who it's for, the style, or your budget. Tap any shoe to see sizes and colours.</p>
+        </div>
+        <span class="shop-count" id="shopCount"><strong>14</strong> styles</span>
+      </div>
+
+      <!-- ============ FILTERS ============ -->
+      <div class="filters reveal">
+
+        <div class="filter-group">
+          <span class="filter-label">Category</span>
+          <div class="pills" id="catPills" role="group" aria-label="Filter by category">
+            <button class="pill active" data-cat="all" type="button">All</button>
+            <button class="pill" data-cat="men" type="button">Men</button>
+            <button class="pill" data-cat="women" type="button">Women</button>
+            <button class="pill" data-cat="kids" type="button">Kids</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">Style</span>
+          <div class="pills" id="typePills" role="group" aria-label="Filter by style">
+            <button class="pill active" data-type="all" type="button">All</button>
+            <button class="pill" data-type="sneakers" type="button">Sneakers</button>
+            <button class="pill" data-type="formal" type="button">Formal</button>
+            <button class="pill" data-type="sandals" type="button">Sandals</button>
+            <button class="pill" data-type="boots" type="button">Boots</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">
+            Price range
+            <span class="price-readout" id="priceReadout">K0 – K2,500</span>
+          </span>
+          <div class="price-slider">
+            <div class="price-track">
+              <span class="price-fill" id="priceFill"></span>
+            </div>
+            <input type="range" id="priceMin" min="0" max="2500" step="50" value="0" aria-label="Minimum price">
+            <input type="range" id="priceMax" min="0" max="2500" step="50" value="2500" aria-label="Maximum price">
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">Sort by</span>
+          <select class="sort-select" id="sortSelect" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </div>
+
+      </div>
+
+      <!-- ============ PRODUCT GRID ============ -->
+      <div class="grid" id="productGrid"></div>
+
+      <!-- ============ EMPTY STATE ============ -->
+      <div class="empty" id="emptyState" hidden>
+        <div class="empty-icon">👟</div>
+        <h3>No shoes match those filters</h3>
+        <p>Try widening your price range or clearing one of the filters.</p>
+        <button class="btn btn-ink" id="resetFilters" type="button">Reset all filters</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== HOW TO ORDER ===================== -->
+  <section class="section how" id="how">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">How to Order</span>
+        <h2>Three steps. No checkout, no account.</h2>
+        <p>We keep it simple — everything happens on WhatsApp.</p>
+      </div>
+
+      <div class="how-grid">
+        <article class="how-item reveal">
+          <div class="how-num">01</div>
+          <h3>Browse &amp; pick your pair</h3>
+          <p>Use the filters to narrow down by category, style and price. Tap any shoe to see available sizes and colours.</p>
+        </article>
+
+        <article class="how-item reveal">
+          <div class="how-num">02</div>
+          <h3>Tap Order on WhatsApp</h3>
+          <p>Your message opens pre-filled with the shoe name, size, colour and price. Just hit send.</p>
+        </article>
+
+        <article class="how-item reveal">
+          <div class="how-num">03</div>
+          <h3>We confirm &amp; deliver</h3>
+          <p>We reply to confirm availability and delivery details. Pay on delivery — cash or mobile money.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA BAND ===================== -->
+  <section class="cta-band">
+    <div class="cta-inner">
+      <h2>Can't find your size?</h2>
+      <p>Message us on WhatsApp — we restock weekly and can often source a specific size or colour for you.</p>
+      <div class="cta-actions">
+        <a href="https://wa.me/260977123456"
+           class="btn btn-accent"
+           data-wa
+           data-wa-text="Hello Kicks, I'm looking for a specific shoe. Here are the details:">
+          <svg viewBox="0 0 32 32" width="17" height="17" fill="currentColor" aria-hidden="true">
+            <path d="M16.004 0h-.008C7.174 0 0 7.176 0 16c0 3.5.946 6.77 2.6 9.6L.08 32l6.6-2.47A15.9 15.9 0 0016.004 32C24.83 32 32 24.824 32 16S24.83 0 16.004 0zm0 29.2c-2.87 0-5.54-.78-7.84-2.14l-.56-.34-3.92 1.46 1.48-3.82-.36-.58A13.14 13.14 0 012.8 16c0-7.28 5.92-13.2 13.2-13.2S29.2 8.72 29.2 16s-5.92 13.2-13.196 13.2z"/>
+            <path d="M23.32 18.9c-.4-.2-2.36-1.16-2.72-1.3-.36-.13-.63-.2-.9.2-.26.4-1.02 1.3-1.25 1.56-.23.27-.46.3-.86.1-.4-.2-1.68-.62-3.2-1.98-1.18-1.05-1.98-2.35-2.2-2.75-.23-.4-.02-.62.17-.82.18-.18.4-.46.6-.7.2-.23.26-.4.4-.66.13-.27.06-.5-.03-.7-.1-.2-.9-2.16-1.23-2.96-.32-.78-.65-.67-.9-.68h-.76c-.27 0-.7.1-1.06.5-.36.4-1.4 1.36-1.4 3.32s1.43 3.86 1.63 4.12c.2.27 2.82 4.3 6.83 6.03.95.41 1.7.66 2.28.84.96.3 1.83.26 2.52.16.77-.11 2.36-.96 2.7-1.9.33-.93.33-1.73.23-1.9-.1-.16-.36-.26-.76-.46z"/>
+          </svg>
+          Ask on WhatsApp
+        </a>
+        <a href="tel:+260977123456" class="btn btn-outline" data-tel>
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/>
+          </svg>
+          Call Us
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+
+    <div class="footer-brand">
+      <a href="#top" class="brand">
+        <span class="brand-mark">K</span>
+        <span class="brand-text">
+          <strong>KICKS</strong>
+          <span>Shoe Store · Lusaka</span>
+        </span>
+      </a>
+      <p>Sneakers, formals, sandals and boots for men, women and kids. Order on WhatsApp,
+         pay on delivery.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <button type="button" data-filter-link="men">Men</button>
+      <button type="button" data-filter-link="women">Women</button>
+      <button type="button" data-filter-link="kids">Kids</button>
+      <button type="button" data-filter-link="sneakers">Sneakers</button>
+      <button type="button" data-filter-link="formal">Formal</button>
+    </div>
+
+    <div class="footer-col">
+      <h4>Info</h4>
+      <a href="#how">How to Order</a>
+      <a href="#shop">Full Collection</a>
+      <a href="#shop">Delivery &amp; Payment</a>
+      <a href="#top">Back to Top</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Get in Touch</h4>
+      <a href="https://wa.me/260977123456" data-wa data-wa-text="Hello Kicks, I'd like to ask about a pair of shoes.">
+        <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+          <path d="M16.004 0h-.008C7.174 0 0 7.176 0 16c0 3.5.946 6.77 2.6 9.6L.08 32l6.6-2.47A15.9 15.9 0 0016.004 32C24.83 32 32 24.824 32 16S24.83 0 16.004 0zm0 29.2c-2.87 0-5.54-.78-7.84-2.14l-.56-.34-3.92 1.46 1.48-3.82-.36-.58A13.14 13.14 0 012.8 16c0-7.28 5.92-13.2 13.2-13.2S29.2 8.72 29.2 16s-5.92 13.2-13.196 13.2z"/>
+          <path d="M23.32 18.9c-.4-.2-2.36-1.16-2.72-1.3-.36-.13-.63-.2-.9.2-.26.4-1.02 1.3-1.25 1.56-.23.27-.46.3-.86.1-.4-.2-1.68-.62-3.2-1.98-1.18-1.05-1.98-2.35-2.2-2.75-.23-.4-.02-.62.17-.82.18-.18.4-.46.6-.7.2-.23.26-.4.4-.66.13-.27.06-.5-.03-.7-.1-.2-.9-2.16-1.23-2.96-.32-.78-.65-.67-.9-.68h-.76c-.27 0-.7.1-1.06.5-.36.4-1.4 1.36-1.4 3.32s1.43 3.86 1.63 4.12c.2.27 2.82 4.3 6.83 6.03.95.41 1.7.66 2.28.84.96.3 1.83.26 2.52.16.77-.11 2.36-.96 2.7-1.9.33-.93.33-1.73.23-1.9-.1-.16-.36-.26-.76-.46z"/>
+        </svg>
+        WhatsApp Us
+      </a>
+      <a href="tel:+260977123456" data-tel>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/>
+        </svg>
+        +260 977 123 456
+      </a>
+      <a href="https://maps.google.com/?q=Lusaka,Zambia" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+        </svg>
+        Lusaka, Zambia
+      </a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span>© <span id="year">2025</span> Kicks Shoe Store. All rights reserved.</span>
+    <span>Free delivery in Lusaka · Pay on delivery · Order on WhatsApp</span>
+  </div>
+</footer>
+
+<!-- ===================== PRODUCT MODAL ===================== -->
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="Close product details">✕</button>
+
+    <div class="modal-grid">
+      <div class="modal-media">
+        <img id="modalImg" src="" alt="">
+      </div>
+
+      <div class="modal-body">
+        <span class="modal-tag" id="modalTag">Sneakers</span>
+        <h3 id="modalTitle">Product name</h3>
+        <div class="modal-price" id="modalPrice">K0 <span>ZMW</span></div>
+        <p class="modal-desc" id="modalDesc"></p>
+
+        <div class="opt-group">
+          <span class="opt-label">Choose size</span>
+          <div class="opt-row" id="modalSizes"></div>
+        </div>
+
+        <div class="opt-group">
+          <span class="opt-label">Choose colour</span>
+          <div class="opt-row" id="modalColors"></div>
+        </div>
+
+        <div class="modal-selection" id="modalSelection"></div>
+
+        <a class="btn btn-wa btn-block" id="modalWa" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 32 32" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <path d="M16.004 0h-.008C7.174 0 0 7.176 0 16c0 3.5.946 6.77 2.6 9.6L.08 32l6.6-2.47A15.9 15.9 0 0016.004 32C24.83 32 32 24.824 32 16S24.83 0 16.004 0zm0 29.2c-2.87 0-5.54-.78-7.84-2.14l-.56-.34-3.92 1.46 1.48-3.82-.36-.58A13.14 13.14 0 012.8 16c0-7.28 5.92-13.2 13.2-13.2S29.2 8.72 29.2 16s-5.92 13.2-13.196 13.2z"/>
+            <path d="M23.32 18.9c-.4-.2-2.36-1.16-2.72-1.3-.36-.13-.63-.2-.9.2-.26.4-1.02 1.3-1.25 1.56-.23.27-.46.3-.86.1-.4-.2-1.68-.62-3.2-1.98-1.18-1.05-1.98-2.35-2.2-2.75-.23-.4-.02-.62.17-.82.18-.18.4-.46.6-.7.2-.23.26-.4.4-.66.13-.27.06-.5-.03-.7-.1-.2-.9-2.16-1.23-2.96-.32-.78-.65-.67-.9-.68h-.76c-.27 0-.7.1-1.06.5-.36.4-1.4 1.36-1.4 3.32s1.43 3.86 1.63 4.12c.2.27 2.82 4.3 6.83 6.03.95.41 1.7.66 2.28.84.96.3 1.83.26 2.52.16.77-.11 2.36-.96 2.7-1.9.33-.93.33-1.73.23-1.9-.1-.16-.36-.26-.76-.46z"/>
+          </svg>
+          Order This Pair on WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== FLOATING WHATSAPP ===================== -->
+<a href="https://wa.me/260977123456"
+   class="wa-float"
+   data-wa
+   data-wa-text="Hello Kicks, I need help choosing a size."
+   aria-label="Chat with Kicks on WhatsApp">
+  <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M16.004 0h-.008C7.174 0 0 7.176 0 16c0 3.5.946 6.77 2.6 9.6L.08 32l6.6-2.47A15.9 15.9 0 0016.004 32C24.83 32 32 24.824 32 16S24.83 0 16.004 0zm0 29.2c-2.87 0-5.54-.78-7.84-2.14l-.56-.34-3.92 1.46 1.48-3.82-.36-.58A13.14 13.14 0 012.8 16c0-7.28 5.92-13.2 13.2-13.2S29.2 8.72 29.2 16s-5.92 13.2-13.196 13.2z"/>
+    <path d="M23.32 18.9c-.4-.2-2.36-1.16-2.72-1.3-.36-.13-.63-.2-.9.2-.26.4-1.02 1.3-1.25 1.56-.23.27-.46.3-.86.1-.4-.2-1.68-.62-3.2-1.98-1.18-1.05-1.98-2.35-2.2-2.75-.23-.4-.02-.62.17-.82.18-.18.4-.46.6-.7.2-.23.26-.4.4-.66.13-.27.06-.5-.03-.7-.1-.2-.9-2.16-1.23-2.96-.32-.78-.65-.67-.9-.68h-.76c-.27 0-.7.1-1.06.5-.36.4-1.4 1.36-1.4 3.32s1.43 3.86 1.63 4.12c.2.27 2.82 4.3 6.83 6.03.95.41 1.7.66 2.28.84.96.3 1.83.26 2.52.16.77-.11 2.36-.96 2.7-1.9.33-.93.33-1.73.23-1.9-.1-.16-.36-.26-.76-.46z"/>
+  </svg>
+</a>
+
+<script>
+/* ==========================================================================
+   KICKS SHOE STORE — SCRIPTS
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   CHANGE YOUR WHATSAPP NUMBER HERE (international format, no + or spaces)
+   This single constant updates every WhatsApp link on the page.
+   -------------------------------------------------------------------------- */
+const WA_NUMBER = "260977123456";
+
+const MAX_PRICE = 2500;
+
+/* ---------------- Product catalogue ---------------- */
+/* Replace images, names, prices, sizes and colours with your real stock. */
+const PRODUCTS = [
+  {
+    id: 1,
+    name: "Air Max 270",
+    category: "men",
+    type: "sneakers",
+    price: 1850,
+    tag: "Best seller",
+    tagHot: true,
+    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    desc: "A lightweight everyday runner with a visible air unit in the heel. Breathable mesh upper, padded collar and a durable rubber outsole — built for Lusaka streets.",
+    sizes: ["6","7","8","9","10","11","12"],
+    colors: [
+      { name: "Black", hex: "#1A1A1A" },
+      { name: "Red", hex: "#D92B2B" },
+      { name: "White", hex: "#F2F2F2" }
+    ]
+  },
+  {
+    id: 2,
+    name: "Classic Leather Oxford",
+    category: "men",
+    type: "formal",
+    price: 1450,
+    tag: "Office ready",
+    image: "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=80",
+    desc: "A clean leather oxford for the office and formal occasions. Cushioned insole and a sturdy stitched sole. Pairs with anything from chinos to a full suit.",
+    sizes: ["6","7","8","9","10","11","12"],
+    colors: [
+      { name: "Tan", hex: "#B07A45" },
+      { name: "Brown", hex: "#5A3E2B" },
+      { name: "Black", hex: "#1A1A1A" }
+    ]
+  },
+  {
+    id: 3,
+    name: "Urban Runner",
+    category: "men",
+    type: "sneakers",
+    price: 1200,
+    tag: "New",
+    image: "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=800&q=80",
+    desc: "A low-profile runner with a flexible sole and breathable knit upper. Light enough for the gym, smart enough for a casual Friday.",
+    sizes: ["6","7","8","9","10","11","12"],
+    colors: [
+      { name: "White", hex: "#F2F2F2" },
+      { name: "Black", hex: "#1A1A1A" },
+      { name: "Grey", hex: "#8A8A8E" }
+    ]
+  },
+  {
+    id: 4,
+    name: "Kicks Slide",
+    category: "men",
+    type: "sandals",
+    price: 450,
+    tag: "Comfort",
+    image: "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=800&q=80",
+    desc: "A cushioned slide sandal for around the house, the pool or a quick run to the shops. Quick-drying strap and a grippy sole.",
+    sizes: ["6","7","8","9","10","11","12"],
+    colors: [
+      { name: "Black", hex: "#1A1A1A" },
+      { name: "Blue", hex: "#2A4E8C" }
+    ]
+  },
+  {
+    id: 5,
+    name: "Cloud Step Sandal",
+    category: "women",
+    type: "sandals",
+    price: 550,
+    tag: "Everyday",
+    image: "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=800&q=80",
+    desc: "A soft-footbed sandal with adjustable straps. Light, comfortable and easy to wear all day — from morning errands to evening plans.",
+    sizes: ["3","4","5","6","7","8"],
+    colors: [
+      { name: "Nude", hex: "#D9B8A0" },
+      { name: "Black", hex: "#1A1A1A" },
+      { name: "White", hex: "#F2F2F2" }
+    ]
+  },
+  {
+    id: 6,
+    name: "High Top Canvas",
+    category: "women",
+    type: "sneakers",
+    price: 950,
+    tag: "Popular",
+    image: "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=80",
+    desc: "A classic high-top canvas sneaker with a rubber toe cap and a padded ankle collar. Goes with jeans, dresses and everything in between.",
+    sizes: ["3","4","5","6","7","8"],
+    colors: [
+      { name: "White", hex: "#F2F2F2" },
+      { name: "Black", hex: "#1A1A1A" },
+      { name: "Pink", hex: "#E8A0B4" }
+    ]
+  },
+  {
+    id: 7,
+    name: "Office Pointed Heel",
+    category: "women",
+    type: "formal",
+    price: 1350,
+    tag: "Office ready",
+    image: "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=800&q=80",
+    desc: "A pointed-toe heel with a mid-height heel and a cushioned footbed. Smart enough for the office, comfortable enough for a full day on your feet.",
+    sizes: ["3","4","5","6","7","8"],
+    colors: [
+      { name: "Black", hex: "#1A1A1A" },
+      { name: "Nude", hex: "#D9B8A0" },
+      { name: "Burgundy", hex: "#6E1E2E" }
+    ]
+  },
+  {
+    id: 8,
+    name: "Mini Runner Kids",
+    category: "kids",
+    type: "sneakers",
+    price: 650,
+    tag: "Kids",
+    image: "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=800&q=80",
+    desc: "A light, flexible sneaker made for running, jumping and everything else. Easy hook-and-loop strap so kids can put them on themselves.",
+    sizes: ["10","11","12","13","1","2"],
+    colors: [
+      { name: "Blue", hex: "#2A4E8C" },
+      { name: "Pink", hex: "#E8A0B4" },
+      { name: "Grey", hex: "#8A8A8E" }
+    ]
+  },
+  {
+    id: 9,
+    name: "School Shoe Kids",
+    category: "kids",
+    type: "formal",
+    price: 500,
+    tag: "Back to school",
+    image: "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=800&q=80",
+    desc: "A durable black school shoe with a scuff-resistant finish and a sturdy sole. Built to survive a full term of playgrounds.",
+    sizes: ["10","11","12","13","1","2"],
+    colors: [
+      { name: "Black", hex: "#1A1A1A" },
+      { name: "Brown", hex: "#5A3E2B" }
+    ]
+  },
+  {
+    id: 10,
+    name: "Kids Beach Sandal",
+    category: "kids",
+    type: "sandals",
+    price: 320,
+    tag: "Value",
+    image: "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=800&q=80",
+    desc: "A bright, waterproof sandal with a quick-dry strap and a grippy sole. Perfect for the pool, the beach and hot Lusaka afternoons.",
+    sizes: ["10","11","12","13","1","2"],
+    colors: [
+      { name: "Blue", hex: "#2A4E8C" },
+      { name: "Pink", hex: "#E8A0B4" },
+      { name: "Yellow", hex: "#E8C23C" }
+    ]
+  },
+  {
+    id: 11,
+    name: "Trail Boot",
+    category: "men",
+    type: "boots",
+    price: 2100,
+    tag: "Premium",
+    image: "https://images.unsplash.com/photo-1449505278894-297fdb3edbc1?auto=format&fit=crop&w=800&q=80",
+    desc: "A rugged ankle boot with a lugged outsole and a padded collar. Built for rough ground, long days and unpredictable weather.",
+    sizes: ["6","7","8","9","10","11","12"],
+    colors: [
+      { name: "Brown", hex: "#5A3E2B" },
+      { name: "Black", hex: "#1A1A1A" }
+    ]
+  },
+  {
+    id: 12,
+    name: "Street Low",
+    category: "women",
+    type: "sneakers",
+    price: 1100,
+    tag: "New",
+    image: "https://images.unsplash.com/photo-1533867617858-e7b97e060509?auto=format&fit=crop&w=800&q=80",
+    desc: "A clean low-top sneaker with a thick sole and a smooth leather upper. Minimal, versatile and easy to dress up or down.",
+    sizes: ["3","4","5","6","7","8"],
+    colors: [
+      { name: "White", hex: "#F2F2F2" },
+      { name: "Black", hex: "#1A1A1A" },
+      { name: "Green", hex: "#3C6E47" }
+    ]
+  },
+  {
+    id: 13,
+    name: "Chelsea Boot",
+    category: "women",
+    type: "boots",
+    price: 1650,
+    tag: "Trending",
+    image: "https://images.unsplash.com/photo-1518894781321-630e638d0742?auto=format&fit=crop&w=800&q=80",
+    desc: "A sleek ankle boot with elastic side panels and a low block heel. Pulls on in seconds and works with jeans, skirts and dresses.",
+    sizes: ["3","4","5","6","7","8"],
+    colors: [
+      { name: "Black", hex: "#1A1A1A" },
+      { name: "Brown", hex: "#5A3E2B" }
+    ]
+  },
+  {
+    id: 14,
+    name: "Derby Formal",
+    category: "men",
+    type: "formal",
+    price: 1750,
+    tag: "Premium",
+    image: "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?auto=format&fit=crop&w=800&q=80",
+    desc: "A polished derby shoe with a leather upper and a stacked heel. A step up for weddings, interviews and anything that needs a sharper finish.",
+    sizes: ["6","7","8","9","10","11","12"],
+    colors: [
+      { name: "Black", hex: "#1A1A1A" },
+      { name: "Brown", hex: "#5A3E2B" }
+    ]
+  }
+];
+
+/* ---------------- Helpers ---------------- */
+function formatK(n){
+  return "K" + Number(n).toLocaleString("en-US");
+}
+
+function waLink(message){
+  return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(message);
+}
+
+const CATEGORY_LABEL = { men: "Men", women: "Women", kids: "Kids" };
+const TYPE_LABEL = { sneakers: "Sneakers", formal: "Formal", sandals: "Sandals", boots: "Boots" };
+
+/* ---------------- State ---------------- */
+const state = {
+  category: "all",
+  type: "all",
+  minPrice: 0,
+  maxPrice: MAX_PRICE,
+  sort: "featured"
+};
+
+/* ---------------- DOM refs ---------------- */
+const grid        = document.getElementById("productGrid");
+const emptyState  = document.getElementById("emptyState");
+const shopCount   = document.getElementById("shopCount");
+const statCount   = document.getElementById("statCount");
+const priceMin    = document.getElementById("priceMin");
+const priceMax    = document.getElementById("priceMax");
+const priceFill   = document.getElementById("priceFill");
+const priceReadout= document.getElementById("priceReadout");
+const sortSelect  = document.getElementById("sortSelect");
+const catPills    = document.getElementById("catPills");
+const typePills   = document.getElementById("typePills");
+
+/* ==========================================================================
+   RENDER PRODUCTS
+   ========================================================================== */
+function getFiltered(){
+  var list = PRODUCTS.filter(function (p) {
+    if (state.category !== "all" && p.category !== state.category) return false;
+    if (state.type !== "all" && p.type !== state.type) return false;
+    if (p.price < state.minPrice || p.price > state.maxPrice) return false;
+    return true;
+  });
+
+  if (state.sort === "price-asc")  list.sort(function (a,b) { return a.price - b.price; });
+  if (state.sort === "price-desc") list.sort(function (a,b) { return b.price - a.price; });
+  if (state.sort === "name")       list.sort(function (a,b) { return a.name.localeCompare(b.name); });
+
+  return list;
+}
+
+function render(){
+  var list = getFiltered();
+
+  // Counts
+  var label = list.length === 1 ? "style" : "styles";
+  shopCount.innerHTML = "<strong>" + list.length + "</strong> " + label;
+  statCount.textContent = PRODUCTS.length;
+
+  // Empty state
+  if (list.length === 0) {
+    grid.innerHTML = "";
+    emptyState.hidden = false;
+    return;
+  }
+  emptyState.hidden = true;
+
+  // Build cards
+  grid.innerHTML = list.map(function (p) {
+    var tagHTML = p.tag
+      ? '<span class="product-tag' + (p.tagHot ? " hot" : "") + '">' + p.tag + "</span>"
+      : "";
+
+    var orderMsg = "Hello Kicks, I'm interested in the " + p.name +
+                   " (" + formatK(p.price) + "). Is it available?";
+
+    return (
+      '<article class="product" data-id="' + p.id + '">' +
+        '<div class="product-media">' +
+          tagHTML +
+          '<span class="product-cat">' + CATEGORY_LABEL[p.category] + "</span>" +
+          '<img src="' + p.image + '" alt="' + p.name + '" loading="lazy" width="800" height="800">' +
+        "</div>" +
+        '<div class="product-body">' +
+          '<span class="product-meta">' + TYPE_LABEL[p.type] + "</span>" +
+          '<h3 class="product-name">' + p.name + "</h3>" +
+          '<p class="product-sub">' + p.sizes.length + " sizes · " + p.colors.length + " colours</p>" +
+          '<div class="product-price">' + formatK(p.price) + "<span>ZMW</span></div>" +
+          '<div class="product-actions">' +
+            '<button class="btn btn-outline btn-sm" type="button" data-view>Details</button>' +
+            '<a class="btn btn-wa btn-sm" href="' + waLink(orderMsg) + '" target="_blank" rel="noopener" data-wa-direct>' +
+              "Order" +
+            "</a>" +
+          "</div>" +
+        "</div>" +
+      "</article>"
+    );
+  }).join("");
+}
+
+/* ==========================================================================
+   FILTERS
+   ========================================================================== */
+function setCategory(cat){
+  state.category = cat;
+  catPills.querySelectorAll(".pill").forEach(function (btn) {
+    btn.classList.toggle("active", btn.dataset.cat === cat);
+  });
+  render();
+}
+
+function setType(type){
+  state.type = type;
+  typePills.querySelectorAll(".pill").forEach(function (btn) {
+    btn.classList.toggle("active", btn.dataset.type === type);
+  });
+  render();
+}
+
+catPills.addEventListener("click", function (e) {
+  var btn = e.target.closest("[data-cat]");
+  if (!btn) return;
+  setCategory(btn.dataset.cat);
+});
+
+typePills.addEventListener("click", function (e) {
+  var btn = e.target.closest("[data-type]");
+  if (!btn) return;
+  setType(btn.dataset.type);
+});
+
+sortSelect.addEventListener("change", function () {
+  state.sort = sortSelect.value;
+  render();
+});
+
+/* ---------------- Price range ---------------- */
+function updatePriceUI(){
+  var min = Number(priceMin.value);
+  var max = Number(priceMax.value);
+  var leftPct  = (min / MAX_PRICE) * 100;
+  var rightPct = (max / MAX_PRICE) * 100;
+
+  priceFill.style.left  = leftPct + "%";
+  priceFill.style.width = (rightPct - leftPct) + "%";
+  priceReadout.textContent = formatK(min) + " – " + formatK(max);
+}
+
+function onPriceInput(e){
+  var min = Number(priceMin.value);
+  var max = Number(priceMax.value);
+
+  // Prevent crossing
+  if (min > max) {
+    if (e.target === priceMin) {
+      priceMin.value = max;
+      min = max;
+    } else {
+      priceMax.value = min;
+      max = min;
+    }
+  }
+
+  state.minPrice = Number(priceMin.value);
+  state.maxPrice = Number(priceMax.value);
+
+  updatePriceUI();
+  render();
+}
+
+priceMin.addEventListener("input", onPriceInput);
+priceMax.addEventListener("input", onPriceInput);
+
+/* ---------------- Reset filters ---------------- */
+document.getElementById("resetFilters").addEventListener("click", function () {
+  setCategory("all");
+  setType("all");
+  priceMin.value = 0;
+  priceMax.value = MAX_PRICE;
+  state.minPrice = 0;
+  state.maxPrice = MAX_PRICE;
+  sortSelect.value = "featured";
+  state.sort = "featured";
+  updatePriceUI();
+  render();
+});
+
+/* ==========================================================================
+   PRODUCT MODAL
+   ========================================================================== */
+var modalOverlay  = document.getElementById("modalOverlay");
+var modalImg      = document.getElementById("modalImg");
+var modalTag      = document.getElementById("modalTag");
+var modalTitle    = document.getElementById("modalTitle");
+var modalPrice    = document.getElementById("modalPrice");
+var modalDesc     = document.getElementById("modalDesc");
+var modalSizes    = document.getElementById("modalSizes");
+var modalColors   = document.getElementById("modalColors");
+var modalSelection= document.getElementById("modalSelection");
+var modalWa       = document.getElementById("modalWa");
+var modalClose    = document.getElementById("modalClose");
+
+var currentProduct = null;
+var selectedSize   = null;
+var selectedColor  = null;
+
+function updateModalSelection(){
+  if (!currentProduct) return;
+
+  modalSelection.innerHTML =
+    "Selected: <strong>Size " + selectedSize + "</strong> · <strong>" +
+    selectedColor.name + "</strong> · " + formatK(currentProduct.price);
+
+  var msg =
+    "Hello Kicks, I'd like to order:\n\n" +
+    "👟 " + currentProduct.name + "\n" +
+    "Size: " + selectedSize + "\n" +
+    "Colour: " + selectedColor.name + "\n" +
+    "Price: " + formatK(currentProduct.price) + "\n\n" +
+    "Is it available?";
+
+  modalWa.href = waLink(msg);
+}
+
+function openModal(id){
+  var p = PRODUCTS.find(function (item) { return item.id === id; });
+  if (!p) return;
+
+  currentProduct = p;
+  selectedSize   = p.sizes[0];
+  selectedColor  = p.colors[0];
+
+  modalImg.src = p.image;
+  modalImg.alt = p.name;
+  modalTag.textContent = TYPE_LABEL[p.type] + " · " + CATEGORY_LABEL[p.category];
+  modalTitle.textContent = p.name;
+  modalPrice.innerHTML = formatK(p.price) + "<span>ZMW</span>";
+  modalDesc.textContent = p.desc;
+
+  // Sizes
+  modalSizes.innerHTML = p.sizes.map(function (s, i) {
+    return '<button type="button" class="size-opt' + (i === 0 ? " active" : "") +
+           '" data-size="' + s + '">' + s + "</button>";
+  }).join("");
+
+  // Colours
+  modalColors.innerHTML = p.colors.map(function (c, i) {
+    return '<button type="button" class="color-opt' + (i === 0 ? " active" : "") +
+           '" data-color="' + c.name + '" aria-label="' + c.name +
+           '" title="' + c.name + '"><span style="background:' + c.hex + '"></span></button>';
+  }).join("");
+
+  updateModalSelection();
+
+  modalOverlay.classList.add("open");
+  document.body.style.overflow = "hidden";
+  modalClose.focus();
+}
+
+function closeModal(){
+  modalOverlay.classList.remove("open");
+  document.body.style.overflow = "";
+  currentProduct = null;
+}
+
+/* Size selection */
+modalSizes.addEventListener("click", function (e) {
+  var btn = e.target.closest("[data-size]");
+  if (!btn) return;
+  selectedSize = btn.dataset.size;
+  modalSizes.querySelectorAll(".size-opt").forEach(function (b) {
+    b.classList.toggle("active", b === btn);
+  });
+  updateModalSelection();
+});
+
+/* Colour selection */
+modalColors.addEventListener("click", function (e) {
+  var btn = e.target.closest("[data-color]");
+  if (!btn) return;
+  var name = btn.dataset.color;
+  selectedColor = currentProduct.colors.find(function (c) { return c.name === name; });
+  modalColors.querySelectorAll(".color-opt").forEach(function (b) {
+    b.classList.toggle("active", b === btn);
+  });
+  updateModalSelection();
+});
+
+modalClose.addEventListener("click", closeModal);
+
+modalOverlay.addEventListener("click", function (e) {
+  if (e.target === modalOverlay) closeModal();
+});
+
+document.addEventListener("keydown", function (e) {
+  if (e.key === "Escape" && modalOverlay.classList.contains("open")) closeModal();
+});
+
+/* ==========================================================================
+   GRID CLICK — open modal or follow WhatsApp link
+   ========================================================================== */
+grid.addEventListener("click", function (e) {
+  // Let direct WhatsApp links work normally
+  if (e.target.closest("[data-wa-direct]")) return;
+
+  var card = e.target.closest(".product");
+  if (card) {
+    openModal(Number(card.dataset.id));
+  }
+});
+
+/* ==========================================================================
+   NAV / FOOTER FILTER SHORTCUTS
+   ========================================================================== */
+document.querySelectorAll("[data-filter-link]").forEach(function (el) {
+  el.addEventListener("click", function () {
+    var value = el.dataset.filterLink;
+
+    // Close mobile nav if open
+    var navLinks = document.getElementById("navLinks");
+    var navToggle = document.getElementById("navToggle");
+    if (navLinks.classList.contains("open")) {
+      navLinks.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+      navToggle.textContent = "☰";
+    }
+
+    if (value === "men" || value === "women" || value === "kids") {
+      setCategory(value);
+    } else if (value === "sneakers" || value === "formal" || value === "sandals" || value === "boots") {
+      setType(value);
+    }
+
+    // Scroll to shop
+    document.getElementById("shop").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+});
+
+/* ==========================================================================
+   WHATSAPP LINK HYDRATION
+   ========================================================================== */
+document.querySelectorAll("[data-wa]").forEach(function (el) {
+  var msg = el.dataset.waText || "Hello Kicks, I'd like to ask about a pair of shoes.";
+  el.href = waLink(msg);
+  el.target = "_blank";
+  el.rel = "noopener";
+});
+
+document.querySelectorAll("[data-tel]").forEach(function (el) {
+  el.href = "tel:+" + WA_NUMBER;
+});
+
+/* ==========================================================================
+   MOBILE NAVIGATION
+   ========================================================================== */
+(function () {
+  var toggle = document.getElementById("navToggle");
+  var links  = document.getElementById("navLinks");
+
+  toggle.addEventListener("click", function () {
+    var open = links.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open);
+    toggle.textContent = open ? "✕" : "☰";
+  });
+
+  links.querySelectorAll("a").forEach(function (a) {
+    a.addEventListener("click", function () {
+      links.classList.remove("open");
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.textContent = "☰";
+    });
+  });
+})();
+
+/* ==========================================================================
+   SCROLL REVEAL
+   ========================================================================== */
+(function () {
+  var items = document.querySelectorAll(".reveal");
+
+  if (!("IntersectionObserver" in window)) {
+    items.forEach(function (el) { el.classList.add("in"); });
+    return;
+  }
+
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("in");
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: "0px 0px -60px 0px" });
+
+  items.forEach(function (el) { io.observe(el); });
+})();
+
+/* ==========================================================================
+   INIT
+   ========================================================================== */
+updatePriceUI();
+render();
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
